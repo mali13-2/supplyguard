@@ -1,0 +1,2 @@
+feature_set,model,test_precision,test_recall,test_f1,test_roc_auc,test_false_positive_rate,test_tp,test_fp,test_tn,test_fn
+codebert_finetuned,codebert,0.9876543209876543,0.9411764705882353,0.963855421686747,0.9957773109243697,0.014285714285714285,160,2,138,10

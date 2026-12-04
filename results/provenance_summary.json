@@ -1,0 +1,12 @@
+{
+  "packages_checked": 768,
+  "with_provenance": 334,
+  "percent_with_provenance": 43.5,
+  "publisher_kinds": {
+    "GitHub": 309,
+    "Google": 24,
+    "GitLab": 1
+  },
+  "signatures_verified": 20,
+  "signatures_checked": 20
+}

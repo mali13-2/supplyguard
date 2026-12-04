@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "supplyguard"
+version = "0.2.0"
+description = "Detect malicious PyPI/npm packages and unsafe pickle-based AI model files before they enter a project."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Maham" }]
+dependencies = [
+    "numpy",
+    "pandas",
+    "scikit-learn",
+    "matplotlib",
+    "joblib",
+    "packaging",
+]
+
+[project.optional-dependencies]
+ml = ["xgboost", "mlflow", "shap", "tabulate"]
+ai = ["torch", "transformers"]
+api = ["fastapi", "uvicorn", "python-multipart"]
+supply = ["pypi-attestations"]
+registry = ["devpi-server", "devpi-client"]
+mlops = ["dvc"]
+dev = ["pytest"]
+all = ["supplyguard[ml,ai,api,supply,registry,mlops,dev]"]
+
+[project.scripts]
+supplyguard = "supplyguard.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+supplyguard = ["js/*.js", "js/*.mjs", "js/package.json", "sandbox/Dockerfile", "sandbox/*.sh"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

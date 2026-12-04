@@ -1,0 +1,30 @@
+[
+  {
+    "period": 2,
+    "deployed_before": "period 1",
+    "candidate_f1": 0.9533,
+    "deployed_f1": 0.9533,
+    "decision": "PROMOTE"
+  },
+  {
+    "period": 3,
+    "deployed_before": "trained on periods 1-1",
+    "candidate_f1": 0.9356,
+    "deployed_f1": 0.754,
+    "decision": "PROMOTE"
+  },
+  {
+    "period": 4,
+    "deployed_before": "trained on periods 1-2",
+    "candidate_f1": 0.9103,
+    "deployed_f1": 0.8826,
+    "decision": "PROMOTE"
+  },
+  {
+    "period": 5,
+    "deployed_before": "trained on periods 1-3",
+    "candidate_f1": 0.911,
+    "deployed_f1": 0.8674,
+    "decision": "PROMOTE"
+  }
+]

@@ -1,0 +1,16 @@
+package,verdict,exit_code,network_attempts,sensitive_file_access,unexpected_processes,suspicious_processes,writes_outside_tmp
+absl_py-2.5.1.tar.gz,NO SUSPICIOUS BEHAVIOR,0,0,0,,,0
+accelerate-1.16.0.tar.gz,NO SUSPICIOUS BEHAVIOR,0,0,0,,,0
+adal-1.2.7.tar.gz,NO SUSPICIOUS BEHAVIOR,0,0,0,,,0
+aenum-3.1.17.tar.gz,NO SUSPICIOUS BEHAVIOR,0,0,0,,,0
+agate-1.14.2.tar.gz,NO SUSPICIOUS BEHAVIOR,0,0,0,,,0
+agent_client_protocol-1.1.0.tar.gz,NO SUSPICIOUS BEHAVIOR,0,0,0,,,0
+aioboto3-15.5.0.tar.gz,SUSPICIOUS,0,0,0,git hg,,0
+aiobotocore-3.10.0.tar.gz,NO SUSPICIOUS BEHAVIOR,1,0,0,,,0
+aiofile-3.12.3.tar.gz,NO SUSPICIOUS BEHAVIOR,0,0,0,,,0
+aiofiles-25.1.0.tar.gz,NO SUSPICIOUS BEHAVIOR,0,0,0,,,0
+aiohappyeyeballs-2.7.1.tar.gz,SUSPICIOUS,0,0,0,git,,0
+aiohttp-3.14.5.tar.gz,SUSPICIOUS,1,0,0,gcc,,0
+aiohttp_retry-2.9.1.tar.gz,NO SUSPICIOUS BEHAVIOR,0,0,0,,,0
+aioitertools-0.13.0.tar.gz,NO SUSPICIOUS BEHAVIOR,0,0,0,,,0
+aiosignal-1.4.0.tar.gz,NO SUSPICIOUS BEHAVIOR,0,0,0,,,0

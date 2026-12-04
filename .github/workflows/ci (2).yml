@@ -1,0 +1,36 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Install
+        run: |
+          pip install -e ".[dev]"
+          npm install --prefix src/supplyguard/js
+      - name: Unit tests (PyPI + npm analyzers, sandbox parser, registries, SBOM)
+        run: pytest -v
+      - name: Demo - tool must block the harmless "malicious" samples
+        run: |
+          supplyguard demo --out demo
+          supplyguard scan demo/tinyutils-1.0.0.tar.gz
+          supplyguard scan demo/npm/tinyhelper-1.0.0.tgz --ecosystem npm
+          # these must FAIL (exit 1), so the step fails if they pass
+          if supplyguard scan demo/reqeusts-2.31.0.tar.gz; then exit 1; fi
+          if supplyguard scan demo/npm/expresss-4.18.2.tgz --ecosystem npm; then exit 1; fi
+          if supplyguard scan-model demo/poisoned_model.pkl; then exit 1; fi
+          if supplyguard scan-requirements demo/requirements.txt; then exit 1; fi
+          echo "All demo attacks were blocked."
+      - name: Generate SBOM
+        run: supplyguard sbom demo/requirements.txt --no-resolve -o sbom.json || true

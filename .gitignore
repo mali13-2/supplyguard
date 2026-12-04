@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+.pytest_cache/
+
+# NEVER upload malware samples or large datasets to GitHub
+external/
+data/malicious/*
+data/benign/*
+data/benign_npm/*
+data/features.csv
+data/features_npm.csv
+data/texts.jsonl
+data/codebert.npz
+!data/malicious/.gitkeep
+!data/benign/.gitkeep
+
+# Generated
+demo/
+mlruns/
+mlartifacts/
+results/model.joblib
+results_npm/model.joblib
+results/sandbox/
+node_modules/
+sbom*.json

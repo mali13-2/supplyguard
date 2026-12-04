@@ -1,0 +1,25 @@
+# core + machine learning
+numpy
+pandas
+scikit-learn
+matplotlib
+joblib
+packaging
+xgboost
+mlflow
+shap
+tabulate
+# AI (CodeBERT)
+torch
+transformers
+# web API
+fastapi
+uvicorn
+python-multipart
+# provenance, registries, data versioning
+pypi-attestations
+devpi-server
+devpi-client
+dvc
+# tests
+pytest

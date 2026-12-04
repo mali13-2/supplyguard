@@ -1,0 +1,5 @@
+outs:
+- md5: d8d8f0b9b8b8ae80390b2b29ae25d508
+  size: 4372465
+  hash: md5
+  path: codebert.npz

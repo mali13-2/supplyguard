@@ -1,0 +1,11 @@
+{
+  "name": "supplyguard-js-helpers",
+  "private": true,
+  "version": "0.2.0",
+  "description": "Node.js helpers for SupplyGuard: Acorn-based JavaScript analysis and the npm popular-packages list",
+  "dependencies": {
+    "acorn": "^8.12.0",
+    "acorn-walk": "^8.3.0",
+    "npm-high-impact": "^1.12.0"
+  }
+}

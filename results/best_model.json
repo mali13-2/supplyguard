@@ -1,0 +1,4 @@
+{
+  "model": "random_forest",
+  "test_f1": 0.9850746268656716
+}
